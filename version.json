@@ -1,0 +1,18 @@
+﻿{
+    "files":  [
+                  {
+                      "sha256":  "4161c1404f12e58023cb48a8a69362d30dc8fdcee2e0f080fb73ff51a2314cd5",
+                      "path":  "Kaizora.exe"
+                  },
+                  {
+                      "sha256":  "1cd41e2c6cdd31d7ce249289b7b712a03c90fc38eb5edb6eb7103c392535d3c2",
+                      "path":  "Kaizora.pck"
+                  },
+                  {
+                      "sha256":  "f5ef4066763ed7d9d6cddb98fede00229366fa92206a21c13ebd8235842f92be",
+                      "path":  "README.txt"
+                  }
+              ],
+    "version":  "1.0.0",
+    "notes":  "Cập nhật hệ thống mùa, thời tiết thực tế, sinh sản 10% \u0026 Baby UI."
+}
